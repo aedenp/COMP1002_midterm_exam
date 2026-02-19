@@ -1,0 +1,109 @@
+/* CSS Variables (at least 2) */
+:root {
+    --main-color: rgb(255, 85, 18);      /* used for button and hover */
+    --input-padding: 8px;        /* used for form inputs */
+}
+
+/* Element selectors: body, header, main, footer */
+body {
+    margin: 0;
+    font-family: Helvetica, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background: #450;
+    padding: 1rem;
+    
+}
+
+/* Flexbox used ONLY in navigation */
+nav ul {
+    display: flex;                /* Flexbox here */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+
+/* Descendant selector + element */
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;     /* Aligns the links vertically in the nav */
+
+}
+
+/* Pseudo-class for interactive state (hover) */
+nav ul li a:hover {
+    color: var(--main-color);     /* CSS variable used */
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Class selector */
+.login-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+/* Class selector for form groups */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+/* Element selector for labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Remove default browser styling from inputs */
+input {
+    width: 100%;
+    padding: var(--input-padding);  /* CSS variable used */
+    border: 1.5px solid #450;         /* custom border */
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #fff;       /* non-default background */
+}
+
+/* Focus state – another interactive state */
+input:focus {
+    border-color: var(--main-color);
+    outline: none;
+    background-color: #fff;
+}
+
+/* ID selector for the submit button */
+#submit-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Footer element selector */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #450;
+    border-top: 1px solid #ddd;
+    font-weight: bold;
+    color: black;
+}

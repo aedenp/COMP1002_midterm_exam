@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header with navigation links -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content: login form card -->
+  <main>
+    <div class="login-card">
+      <h1>Login</h1>
+      <!-- Form submits to same page using POST method -->
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <!-- Email input with validation and placeholder -->
+          <input type="email" id="email" name="email" class="form-control" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <!-- Password field masks input -->
+          <input type="password" id="password" name="password" class="form-control" required placeholder="••••••••">
+        </div>
+        <button type="submit" id="btn-login">Sign in</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer with copyright -->
+  <footer>
+    <p>&copy; 2025 Small Login Page. All rights reserved.</p>
+  </footer>
+</body>
+</html>
